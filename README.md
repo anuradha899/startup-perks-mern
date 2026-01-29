@@ -2,7 +2,7 @@
 
 A professional MERN stack application to discover and search for exclusive startup deals.
 
-## 🛠 Tech Stack
+## Tech Stack
 - **Frontend**: Next.js 15 (App Router), Tailwind CSS
 - **Backend**: Node.js, Express.js
 - **Database**: MongoDB (Connected via Mongoose)
